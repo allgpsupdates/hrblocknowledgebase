@@ -1,0 +1,89 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "HR Block Knowledge Base",
+  "theme": "mint",
+  "colors": {
+    "primary": "#176B4D",
+    "light": "#2F8B68",
+    "dark": "#0F4D38"
+  },
+  "description": "Independent informational guides about H&R Block desktop tax software downloads, installation, account access, and activation troubleshooting. Not affiliated with H&R Block.",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Purchased software downloads",
+        "pages": [
+          "downloads/01-handr-block-download-software-already-paid-account-dashboard-access-loca",
+          "downloads/02-download-handr-block-software-already-purchased-for-continuing-your-tax",
+          "downloads/03-download-handr-block-already-purchased-new-computer-download-restore-you",
+          "downloads/09-handr-block-software-download-already-purchased-and-understand-your-exis",
+          "downloads/14-handr-block-software-download-purchased-link-account-dashboard-navigatio",
+          "downloads/16-h-and-r-block-tax-software-2026-download-already-purchased-and-learn-whe",
+          "downloads/17-how-to-download-purchased-handr-block-software-through-your-existing-cus",
+          "downloads/31-handr-block-download-software-already-paid",
+          "downloads/32-download-handr-block-software-already-purchased",
+          "downloads/33-download-handr-block-already-purchased",
+          "downloads/39-handr-block-software-download-already-purchased"
+        ]
+      },
+      {
+        "group": "Installation and reinstallation",
+        "pages": [
+          "installation/04-install-handr-block-software-already-purchased-and-prepare-your-desktop",
+          "installation/06-reinstall-handr-block-downloaded-software-on-a-replacement-laptop-with-t",
+          "installation/12-install-hr-block-on-new-computer-and-rebuild-your-familiar-desktop-filin",
+          "installation/18-handr-block-software-and-installation-and-what-to-know-before-downloadin",
+          "installation/20-reinstall-hr-block-already-purchased-software-when-preparing-a-recently",
+          "installation/21-handr-block-tax-software-deluxe-2026-win-mac-online-code-windows-and-mac",
+          "installation/34-install-handr-block-software-already-purchased",
+          "installation/35-install-handr-block-with-activation-code"
+        ]
+      },
+      {
+        "group": "Activation and registration",
+        "pages": [
+          "activation/05-install-handr-block-with-activation-code-registration-information-unders",
+          "activation/07-enter-handr-block-activation-code-and-organize-your-purchase-details-bef",
+          "activation/08-handr-block-enter-activation-code-to-get-your-previously-purchased-deskt",
+          "activation/13-how-to-download-handr-block-with-activation-code-and-register-your-purch",
+          "activation/15-installing-handr-block-with-activation-code-and-understanding-how-purcha",
+          "activation/19-handr-block-software-2026-download-with-activation-code-to-complete-prod",
+          "activation/22-activate-hrblock-com-hmj-for-entering-your-handr-block-activation-code-a",
+          "activation/23-activate-hrblock-com-hrj-activation-code-entry-complete-your-handr-block",
+          "activation/24-activate-hrblock-com-hrc-product-license-verification-prepare-for-deskto",
+          "activation/26-activate-hrblock-com-hzj-and-what-to-know-before-submitting-your-handr-b",
+          "activation/27-how-to-use-activate-hrblock-com-hrh-to-register-your-handr-block-softwar",
+          "activation/28-activate-hrblock-com-grj-online-product-verification-confirm-your-softwa",
+          "activation/36-reinstall-handr-block-downloaded-software",
+          "activation/37-enter-handr-block-activation-code"
+        ]
+      },
+      {
+        "group": "Account and product access",
+        "pages": [
+          "account/11-handr-block-login-my-account-and-understand-where-to-find-your-product-a"
+        ]
+      },
+      {
+        "group": "Activation paths and common questions",
+        "pages": [
+          "activation-reference/10-activate-hrblock-com-activation-troubleshooting-review-common-product-re",
+          "activation-reference/25-activate-hrblock-com-hrm-activation-troubleshooting-address-common-produ",
+          "activation-reference/29-activate-hrblock-com-crj-and-a-practical-approach-to-connecting-your-dig",
+          "activation-reference/30-activate-hrblock-com-hrm-and-common-questions-about-software-registratio",
+          "activation-reference/38-handr-block-enter-activation-code",
+          "activation-reference/40-activate-hrblock-com-crj",
+          "activation-reference/41-activate-hrblock-com-grj",
+          "activation-reference/42-activate-hrblock-com-hmj",
+          "activation-reference/43-activate-hrblock-com-hrc",
+          "activation-reference/44-activate-hrblock-com-hmd"
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "metatags": {
+      "msvalidate.01": "0C930A4ADBB0E8FA189A9C17547982BF"
+    }
+  }
+}
